@@ -1,7 +1,11 @@
 import React from "react";
+import "./App.module.scss";
+import Game from "./components/game/Game";
 
-const App = () => {
-	return <div>app</div>;
+interface IProps {}
+
+const App: React.FC<IProps> = () => {
+	return <Game />;
 };
 
 export default App;

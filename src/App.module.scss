@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto+Slab:100&display=swap");
+@import "./variables.scss";
+
+* {
+	font-family: "Roboto Slab", serif;
+	font-weight: 100;
+	color: $font-color;
+	font-size: $font-size-s;
+}
