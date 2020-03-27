@@ -1,7 +1,11 @@
-.board {
-	border: 1px solid black;
+@import "../../../variables.scss";
 
+.board {
 	width: 50vw;
 	height: 200vh;
 	margin: 2vh 0;
+	box-shadow: $box-shadow;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 }
