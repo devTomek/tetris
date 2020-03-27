@@ -1,4 +1,4 @@
-import React from "react";
+import React, { FC } from "react";
 import styles from "./Button.module.scss";
 import classNames from "classnames";
 
@@ -8,7 +8,7 @@ interface IProps {
 	className?: string;
 }
 
-const Button: React.FC<IProps> = ({ text, onClick, className, ...props }) => {
+const Button: FC<IProps> = ({ text, onClick, className, ...props }) => {
 	const classes = classNames([styles.button, className]);
 
 	return (
