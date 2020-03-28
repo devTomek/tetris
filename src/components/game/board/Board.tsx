@@ -1,8 +1,8 @@
 import React, { useRef, FC, useEffect, useState } from "react";
 import styles from "./Board.module.scss";
-import HeroText from "./heroText/HeroText";
-import StartButton from "./startButton/StartButton";
 import BoardContext from "./BoardContext";
+import Tetris from "./tetris/Tetris";
+import StartingPage from "./startingPage/StartingPage";
 
 export interface IBoardSize {
 	height: number;
@@ -28,8 +28,8 @@ const Board: FC<IProps> = () => {
 	return (
 		<BoardContext.Provider value={boardSize}>
 			<div ref={boardRef} className={styles.board}>
-				<HeroText />
-				<StartButton />
+				<StartingPage />
+				<Tetris />
 			</div>
 		</BoardContext.Provider>
 	);

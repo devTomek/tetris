@@ -1,7 +1,7 @@
 import React, { FC, useContext, useEffect, useState } from "react";
-import Button from "../../../button/Button";
-import BoardContext from "../BoardContext";
-import { initialBoardSize, IBoardSize } from "../Board";
+import Button from "../../../../button/Button";
+import BoardContext from "../../BoardContext";
+import { initialBoardSize, IBoardSize } from "../../Board";
 
 interface IProps {}
 
