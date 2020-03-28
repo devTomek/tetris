@@ -7,8 +7,18 @@
 	border-radius: $border-radius;
 	box-shadow: $box-shadow;
 	font-size: $font-size-m;
+	transition: background-color 0.3s ease-in-out, transform 0.1s ease-in-out;
 
 	&:hover {
 		cursor: pointer;
+		background-color: $light-gray;
+	}
+
+	&:focus {
+		outline: 0;
+	}
+
+	&:active {
+		transform: scale(0.75, 0.75);
 	}
 }

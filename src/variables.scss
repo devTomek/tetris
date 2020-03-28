@@ -1,8 +1,12 @@
-$font-color: #898989;
+$light-gray: #eeeeee;
+$gray: #dddddd;
+$dark-gray: #898989;
+
+$font-color: $dark-gray;
 $font-size-l: 6rem;
 $font-size-m: 2.5rem;
 $font-size-s: 2rem;
 
 $border-radius: 25px;
 
-$box-shadow: 0 0 25px 5px #dddddd;
+$box-shadow: 0 0 25px 5px $light-gray;

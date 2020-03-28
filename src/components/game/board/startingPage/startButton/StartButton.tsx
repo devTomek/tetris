@@ -16,7 +16,9 @@ const StartButton: FC<IProps> = () => {
 	const play = () => {
 		const { height, y } = boardSize;
 		const halfBoardHeight = height / 2 + Math.abs(y * 2);
-		window.scrollTo({ top: halfBoardHeight, behavior: "smooth" });
+		setTimeout(() => {
+			window.scrollTo({ top: halfBoardHeight, behavior: "smooth" });
+		}, 100);
 	};
 
 	return (
