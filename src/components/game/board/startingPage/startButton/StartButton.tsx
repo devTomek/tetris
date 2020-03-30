@@ -10,12 +10,12 @@ const StartButton: FC<IProps> = () => {
 	const [boardSize, setBoardSize] = useState<IBoardSize>(initialBoardSize);
 
 	useEffect(() => {
-		setBoardSize({ height, y: y });
+		setBoardSize({ height, y });
 	}, [height, y]);
 
 	const play = () => {
 		const { height, y } = boardSize;
-		const halfBoardHeight = height / 2 + Math.abs(y * 2);
+		const halfBoardHeight = Math.floor(height / 2 + Math.abs(y * 2));
 		setTimeout(() => {
 			window.scrollTo({ top: halfBoardHeight, behavior: "smooth" });
 		}, 100);
@@ -23,7 +23,7 @@ const StartButton: FC<IProps> = () => {
 
 	return (
 		<div>
-			<Button text="Play" onClick={play} />
+			<Button data-testid="start-button" text="Play" onClick={play} />
 		</div>
 	);
 };
