@@ -21,11 +21,7 @@ const StartButton: FC<IProps> = () => {
 		}, 100);
 	};
 
-	return (
-		<div>
-			<Button data-testid="start-button" text="Play" onClick={play} />
-		</div>
-	);
+	return <Button data-testid="start-button" text="Play" onClick={play} />;
 };
 
 export default StartButton;
