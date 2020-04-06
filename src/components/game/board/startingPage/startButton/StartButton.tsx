@@ -3,6 +3,10 @@ import Button from "../../../../button/Button";
 import BoardContext from "../../BoardContext";
 import { initialBoardSize, IBoardSize } from "../../Board";
 
+export interface IStartButton {
+	started: boolean;
+}
+
 interface IProps {}
 
 const StartButton: FC<IProps> = () => {
@@ -16,6 +20,7 @@ const StartButton: FC<IProps> = () => {
 	const play = () => {
 		const { height, y } = boardSize;
 		const halfBoardHeight = Math.floor(height / 2 + Math.abs(y * 2));
+
 		setTimeout(() => {
 			window.scrollTo({ top: halfBoardHeight, behavior: "smooth" });
 		}, 100);

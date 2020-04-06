@@ -22,3 +22,21 @@
 		transform: scale(0.75, 0.75);
 	}
 }
+
+.small {
+	width: 300px;
+	height: 100px;
+	font-size: $font-size-s;
+}
+
+.medium {
+	width: 400px;
+	height: 150px;
+	font-size: $font-size-m;
+}
+
+.large {
+	width: 500px;
+	height: 200px;
+	font-size: $font-size-l;
+}

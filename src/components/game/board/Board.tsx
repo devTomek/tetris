@@ -3,6 +3,7 @@ import styles from "./Board.module.scss";
 import BoardContext from "./BoardContext";
 import Tetris from "./tetris/Tetris";
 import StartingPage from "./startingPage/StartingPage";
+import EndButton from "../endButton/EndButton";
 
 export interface IBoardSize {
 	height: number;
@@ -11,7 +12,7 @@ export interface IBoardSize {
 
 export const initialBoardSize = {
 	height: 0,
-	y: 0
+	y: 0,
 };
 
 interface IProps {}
@@ -29,6 +30,7 @@ const Board: FC<IProps> = () => {
 		<BoardContext.Provider value={boardSize}>
 			<div ref={boardRef} className={styles.board}>
 				<StartingPage />
+				<EndButton />
 				<Tetris />
 			</div>
 		</BoardContext.Provider>
