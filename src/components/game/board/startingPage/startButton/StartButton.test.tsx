@@ -2,18 +2,18 @@ import React from "react";
 import { render } from "@testing-library/react";
 import StartButton from "./StartButton";
 import "@testing-library/jest-dom/extend-expect";
-import BoardContext from "../../BoardContext";
 import { sleep } from "../../../../../testUtils";
+
+//todo
+jest.mock("react-redux", () => ({
+	useSelector: () => ({ height: 999, y: -11 }),
+}));
 
 describe("StartButton", () => {
 	test("should scroll page to half when click", async () => {
 		//Arrange
 		window.scrollTo = jest.fn();
-		const { getByTestId } = render(
-			<BoardContext.Provider value={{ height: 999, y: 11 }}>
-				<StartButton />
-			</BoardContext.Provider>
-		);
+		const { getByTestId } = render(<StartButton />);
 
 		//Act
 		getByTestId("start-button").click();
@@ -22,7 +22,7 @@ describe("StartButton", () => {
 		//Assert
 		expect(window.scrollTo).toHaveBeenCalledWith({
 			top: 521,
-			behavior: "smooth"
+			behavior: "smooth",
 		});
 	});
 });
