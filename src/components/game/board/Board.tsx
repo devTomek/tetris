@@ -13,8 +13,8 @@ const Board: FC<IProps> = () => {
 	const dispatch = useDispatch();
 
 	useEffect(() => {
-		const boardSize = boardRef.current.getBoundingClientRect();
-		dispatch(setBoardSize(boardSize));
+		const { height, y } = boardRef.current.getBoundingClientRect();
+		dispatch(setBoardSize({ height, y }));
 	}, [dispatch, boardRef]);
 
 	return (
