@@ -4,7 +4,6 @@ import StartButton from "./StartButton";
 import "@testing-library/jest-dom/extend-expect";
 import { sleep } from "../../../../../testUtils";
 
-//todo
 jest.mock("react-redux", () => ({
 	useSelector: () => ({ height: 999, y: -11 }),
 }));
